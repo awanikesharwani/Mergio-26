@@ -18,8 +18,8 @@
   left: 10px;
   z-index: 9999;
   padding: 8px 15px;
-  background: #000000d5;
-  color: #ffffff9a;
+  background: var(--ice);
+  color: var(--on-ice);
   border-radius: 5px;
   text-decoration: none;
   margin-top: 15px;
@@ -28,4 +28,8 @@
 
 .skip-link:focus {
   top: 10px;
+}
+
+main:focus {
+  outline: none;
 }

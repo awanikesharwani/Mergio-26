@@ -23,6 +23,7 @@ export function SkyShell({
   return (
     <>
       <IconSprite />
+      <a href="#main-content" className="skip-link">Skip to content</a>
       <div className="auth-page">
         <div className="aurora" aria-hidden="true" />
         <Stars />
@@ -43,7 +44,7 @@ export function SkyShell({
             <ThemeToggle />
           </div>
         </div>
-        <main className={`wrap auth-main${wide ? " auth-main-wide" : ""}`}>{children}</main>
+        <main id="main-content" tabIndex={-1} className={`wrap auth-main${wide ? " auth-main-wide" : ""}`}>{children}</main>
       </div>
     </>
   );

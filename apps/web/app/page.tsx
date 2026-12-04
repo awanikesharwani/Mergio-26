@@ -22,16 +22,13 @@ export default async function HomePage() {
   return (
   <>
     <IconSprite />
-
     <a href="#main-content" className="skip-link">
       Skip to content
     </a>
-
     <SiteHeader viewer={viewer} />
-
     <main id="main-content" tabIndex={-1}>
       <Hero viewer={viewer} />
-
+      {/* Continuous winter-night background behind every section below the hero. */}
       <div className="night">
         <About viewer={viewer} />
         <HowItWorks />
@@ -41,10 +38,10 @@ export default async function HomePage() {
         <Maintainers />
         <Faq />
         <FinalCta viewer={viewer} />
+        {/* Last, so the snow paints in front of the scene art but still behind all content. */}
         <NightSnow />
       </div>
     </main>
-
     <SiteFooter viewer={viewer} />
     <ScrollEffects />
   </>
